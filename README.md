@@ -60,7 +60,7 @@ Analytical **Full-Stack Developer** with a background in Computer Science, speci
 
 - 🚚 **[Delivery-Managment-system](https://github.com/aya-nt/Delivery-Managment-system)** – Full-Stack logistics management platform using Next.js, Django REST framework, and Google Maps API for real-time tracking.
 - 🩺 **[CareConnect](https://github.com/aya-nt/CareConnect)** – Telehealth & emergency alert mobile application built with React Native and TypeScript featuring real-time event dispatches.
-- 📄 **SaaS EDMS / GED System** – Cloud-native enterprise document management platform built with ASP.NET Core, ABP Framework, and custom OCR text ingestion.
+- 📄 **[SaaS EDMS / GED System](https://github.com/GED-project)** – Cloud-native enterprise document management platform built with ASP.NET Core, ABP Framework, and custom OCR text ingestion.
 - ⚽ **KickOff – Sports Analytics** – Dark-themed React Native mobile app with real-time data visualization and synchronized stats.
 - 🏥 **[Cabinet_medical_repo](https://github.com/elhadi-zertal/Cabinet_medical_repo)** – Desktop medical record management application built in Java with strict OOP architecture.
 
